@@ -6,8 +6,8 @@ This repository contains my Data Structures and Algorithms (DSA) lab programs im
 
 | No. | Experiment | Programs |
 |---|---|---|
-| 1 | Array Operations | `array.cpp` |
-| 2 | Sorting Algorithms | `sort.cpp` |
+| 1 | Array Operations | Insertion, Deletion, Linear Search, Binary Search, Largest and Smallest, Reverse and Merge Two Sorted Arrays into a Single Sorted Array |
+| 2 | Sorting Algorithms | Bubble, Selection, Insertion, Merge, Quick and Heap Sort |
 | 3 | Linked List | Singly, Doubly and Circular Linked List |
 | 4 | Stack | Stack using Array and Linked List |
 | 5 | Queue | Queue using Array, Linked List, Circular Queue and Deque |
